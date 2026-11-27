@@ -404,3 +404,21 @@ img.responsavel-foto { object-fit: cover; padding: 0; background: none; }
 }
 
 .card .card-title { padding-left: 0; padding-top: 0; }
+
+/* Etiquetas "Atuamos em" no topo das páginas de área */
+.hero ul.hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 18px 0 0;
+    margin: 0;
+    list-style: none;
+}
+.hero-tags li {
+    color: var(--dourado-claro);
+    border: 1px solid rgba(198, 168, 106, 0.45);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 0.82rem;
+    font-weight: 500;
+}
