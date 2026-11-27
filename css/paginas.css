@@ -517,3 +517,33 @@ img.responsavel-foto { object-fit: cover; padding: 0; background: none; }
 @media (max-width: 560px) { .cards.cards-4 { grid-template-columns: 1fr; } }
 
 .site-footer .footer-col .footer-link { display: block; margin-top: 8px; }
+
+/* ===== Página inicial institucional ===== */
+.apresenta { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 40px; align-items: center; }
+.apresenta-foto { width: 240px; height: 240px; border-radius: 50%; object-fit: cover; border: 3px solid var(--dourado); }
+.apresenta-links { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 8px; }
+.area-destaque {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 28px;
+    background: linear-gradient(135deg, rgba(198,168,106,0.16), rgba(198,168,106,0.04));
+    border: 1px solid rgba(198,168,106,0.45); border-radius: 20px; padding: 28px; margin-bottom: 16px;
+}
+.area-destaque h3 { padding: 0; font-size: 1.6rem; color: var(--branco); margin-bottom: 10px; }
+.area-destaque p { color: rgba(245,245,245,0.85); line-height: 1.6; }
+.area-testes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.area-testes a { border: 1px solid var(--dourado); color: var(--dourado-claro); border-radius: 999px; padding: 8px 14px; font-size: 0.88rem; font-weight: 600; }
+.area-testes a:hover { background: var(--dourado); color: var(--preto); }
+.area-beneficios { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.area-beneficios a { display: block; background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 14px 16px; }
+.area-beneficios a:hover { border-color: var(--dourado); }
+.area-beneficios strong { display: block; color: var(--branco); margin-bottom: 4px; }
+.area-beneficios span { display: block; color: rgba(245,245,245,0.75); font-size: 0.88rem; line-height: 1.45; }
+.servicos.servicos-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 900px) {
+    .apresenta { grid-template-columns: 1fr; justify-items: center; text-align: left; }
+    .apresenta-foto { width: 180px; height: 180px; }
+    .area-destaque { grid-template-columns: 1fr; padding: 22px; }
+    .servicos.servicos-4 { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+    .area-beneficios, .servicos.servicos-4 { grid-template-columns: 1fr; }
+}
