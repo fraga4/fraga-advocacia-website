@@ -336,3 +336,5 @@ header .menu { padding: 0; flex: 1 1 auto; }
 .google-link.dark { background: transparent; color: var(--dourado-claro); border-color: rgba(198, 168, 106, 0.5); margin: 22px 12px 0 0; }
 .responsavel .wpp-button { vertical-align: middle; }
 .site-footer .footer-link + .footer-link, .endereco + .footer-link { display: inline-block; margin-top: 8px; }
+
+img.responsavel-foto { object-fit: cover; padding: 0; background: none; }
