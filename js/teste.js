@@ -80,6 +80,7 @@
             '<p class="teste-aviso">As suas respostas vão junto na mensagem, e você pode revisar antes de enviar. Este teste é uma orientação inicial e não garante o benefício: a análise depende dos seus documentos.</p>' +
             '<button type="button" class="teste-voltar teste-refazer">Refazer o teste</button>' +
             '</div>';
+        if (window.fragaEvento) { window.fragaEvento('teste_concluido', { teste: cfg.id, resultado: r.nivel }); }
         raiz.querySelector('.teste-pergunta').focus();
         raiz.querySelector('.teste-refazer').addEventListener('click', function () {
             respostas = {}; historico = []; mostrar(0);
