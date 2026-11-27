@@ -422,3 +422,84 @@ img.responsavel-foto { object-fit: cover; padding: 0; background: none; }
     font-size: 0.82rem;
     font-weight: 500;
 }
+
+/* ===== Testes "Tenho direito?" ===== */
+.teste-topo {
+    background: var(--preto);
+    border-radius: 20px;
+    padding: 48px 50px 40px;
+}
+.teste-topo h1 { padding: 0; font-size: 2.6rem; line-height: 1.1; }
+.teste-topo .hero-sub { padding-top: 14px; color: rgba(245,245,245,0.85); max-width: 60ch; line-height: 1.6; }
+.teste-caixa {
+    background: #fff;
+    border: 1px solid rgba(0,0,0,0.08);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    border-radius: 20px;
+    padding: 34px 40px;
+    margin: 18px auto 0;
+    max-width: 760px;
+}
+.teste-progresso { height: 6px; background: #eee; border-radius: 99px; overflow: hidden; }
+.teste-progresso span { display: block; height: 100%; background: var(--dourado); transition: width .25s; }
+.teste-contador { font-size: 0.82rem; color: #777; margin: 10px 0 6px; }
+.teste-pergunta { font-size: 1.45rem; line-height: 1.3; color: var(--preto); outline: none; margin-bottom: 8px; }
+.teste-dica { color: #555; font-size: 0.92rem; line-height: 1.5; margin-bottom: 6px; }
+.teste-opcoes { display: grid; gap: 10px; margin-top: 16px; }
+.teste-opcao {
+    text-align: left;
+    background: #fafafa;
+    border: 1.5px solid rgba(0,0,0,0.12);
+    border-radius: 14px;
+    padding: 16px 18px;
+    font-size: 1.02rem;
+    font-weight: 500;
+    color: var(--preto);
+    cursor: pointer;
+}
+.teste-opcao:hover, .teste-opcao:focus-visible { border-color: var(--dourado); background: #fffaf0; outline: none; }
+.teste-form { margin-top: 16px; display: grid; gap: 10px; max-width: 360px; }
+.teste-label { font-weight: 600; color: var(--preto); }
+.teste-moeda { display: flex; align-items: center; border: 1.5px solid rgba(0,0,0,0.15); border-radius: 14px; padding: 0 14px; background: #fafafa; }
+.teste-moeda span { color: #666; font-weight: 600; margin-right: 8px; }
+.teste-moeda input { border: 0; background: transparent; font-size: 1.2rem; padding: 14px 0; width: 100%; outline: none; }
+.teste-moeda:focus-within { border-color: var(--dourado); }
+.teste-avancar {
+    background: var(--preto); color: var(--branco); border-radius: 999px; padding: 14px 22px;
+    font-weight: 600; font-size: 1rem; cursor: pointer;
+}
+.teste-voltar { background: none; color: #666; font-size: 0.92rem; margin-top: 18px; cursor: pointer; text-decoration: underline; }
+.teste-selo {
+    display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+    padding: 6px 12px; border-radius: 999px; margin-bottom: 12px;
+}
+.teste-alto .teste-selo { background: #e6f6ea; color: #1d6b35; }
+.teste-medio .teste-selo { background: #fff4dc; color: #8a5a00; }
+.teste-baixo .teste-selo, .teste-neutro .teste-selo { background: #eef0f3; color: #44505e; }
+.teste-texto { color: #333; line-height: 1.65; font-size: 1.02rem; }
+.teste-notas { margin: 14px 0 0; padding-left: 20px; display: block; color: #333; line-height: 1.6; }
+.teste-notas li { margin-bottom: 6px; }
+.teste-resultado .wpp-button.teste-cta { position: static; margin-top: 22px; white-space: normal; text-align: left; }
+.teste-aviso { font-size: 0.82rem; color: #777; margin-top: 12px; line-height: 1.5; }
+.teste-privacidade, .teste-saiba { text-align: center; color: #666; font-size: 0.88rem; margin-top: 16px; }
+.link-escuro { color: #8A6A2E; font-weight: 600; }
+
+/* chamada para o teste nas páginas de benefício */
+.chamada-teste {
+    display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+    background: #fffaf0; border: 1px solid rgba(198,168,106,0.5); border-radius: 16px;
+    padding: 18px 22px; margin-top: 22px;
+}
+.chamada-teste p { color: var(--preto); font-weight: 600; }
+.chamada-teste span { display: block; color: #555; font-weight: 400; font-size: 0.92rem; }
+.chamada-teste a {
+    background: var(--preto); color: var(--dourado-claro); border-radius: 999px; padding: 12px 20px; font-weight: 600; white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    .teste-topo { padding: 32px 22px; }
+    .teste-topo h1 { font-size: 1.85rem; }
+    .teste-caixa { padding: 24px 18px; }
+    .teste-pergunta { font-size: 1.22rem; }
+    .chamada-teste a { width: 100%; text-align: center; }
+}
