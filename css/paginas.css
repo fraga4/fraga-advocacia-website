@@ -338,3 +338,69 @@ header .menu { padding: 0; flex: 1 1 auto; }
 .site-footer .footer-link + .footer-link, .endereco + .footer-link { display: inline-block; margin-top: 8px; }
 
 img.responsavel-foto { object-fit: cover; padding: 0; background: none; }
+
+/* Menu com submenu do Previdenciário */
+.menu { align-items: center; }
+.menu-grupo { position: relative; }
+.menu-grupo > a::after { content: " ▾"; font-size: 0.75em; }
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -14px;
+    padding: 14px 0 8px;
+    min-width: 220px;
+    z-index: 1001;
+}
+.submenu::before {
+    content: "";
+    position: absolute;
+    inset: 8px 0 0 0;
+    background: var(--preto-secundario);
+    border: 1px solid rgba(198, 168, 106, 0.3);
+    border-radius: 12px;
+    z-index: -1;
+}
+.submenu a { display: block; padding: 8px 16px; }
+.menu-grupo:hover .submenu,
+.menu-grupo:focus-within .submenu { display: block; }
+
+/* Quadro no topo das páginas de área (sem foto) */
+.hero-painel {
+    background: var(--preto-secundario);
+    border: 1px solid rgba(198, 168, 106, 0.35);
+    border-radius: 24px;
+    padding: 30px 32px;
+}
+.hero-painel-titulo {
+    color: var(--dourado);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+.hero-painel ul { display: block; padding: 0; gap: 0; list-style: none; }
+.hero-painel li {
+    color: var(--branco);
+    font-size: 1rem;
+    padding: 11px 0 11px 26px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    position: relative;
+}
+.hero-painel li:first-child { border-top: 0; }
+.hero-painel li::before { content: "✓"; position: absolute; left: 0; color: var(--dourado); font-weight: 700; }
+
+/* Cartões de área em fundo escuro */
+.servico-dark { background: rgba(255, 255, 255, 0.04); border-color: rgba(198, 168, 106, 0.22); box-shadow: none; }
+.servico-dark .card-title { color: var(--branco); }
+.servico-dark .card-text { color: rgba(245, 245, 245, 0.8); }
+.servico-dark .saiba-mais { color: var(--dourado-claro); }
+
+@media (max-width: 900px) {
+    .submenu { display: none !important; }
+    .menu-grupo > a::after { content: ""; }
+    .hero-painel { padding: 22px; }
+}
+
+.card .card-title { padding-left: 0; padding-top: 0; }
