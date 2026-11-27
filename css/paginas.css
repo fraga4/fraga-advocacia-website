@@ -503,3 +503,9 @@ img.responsavel-foto { object-fit: cover; padding: 0; background: none; }
     .teste-pergunta { font-size: 1.22rem; }
     .chamada-teste a { width: 100%; text-align: center; }
 }
+
+.outras-cidades { margin-top: 22px; color: #555; font-size: 0.95rem; line-height: 1.7; }
+.outras-cidades a { color: #8A6A2E; font-weight: 600; }
+.local-info a.link-escuro { color: #8A6A2E; }
+
+.site-footer a[data-cta="google_footer"], .site-footer a[data-cta="cidades_footer"] { display: block; margin-top: 8px; }
