@@ -1,8 +1,1 @@
-{
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/src/html/index.html"
-    }
-  ]
-}
+{}
