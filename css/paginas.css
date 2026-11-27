@@ -509,3 +509,11 @@ img.responsavel-foto { object-fit: cover; padding: 0; background: none; }
 .local-info a.link-escuro { color: #8A6A2E; }
 
 .site-footer a[data-cta="google_footer"], .site-footer a[data-cta="cidades_footer"] { display: block; margin-top: 8px; }
+
+.sobre-texto p { color: #333; line-height: 1.75; font-size: 1.04rem; max-width: 72ch; margin-bottom: 14px; }
+.cards.cards-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.site-footer a[data-cta="sobre_footer"] { display: block; margin-top: 8px; }
+@media (max-width: 900px) { .cards.cards-4 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .cards.cards-4 { grid-template-columns: 1fr; } }
+
+.site-footer .footer-col .footer-link { display: block; margin-top: 8px; }
