@@ -572,3 +572,12 @@ img.responsavel-foto { object-fit: cover; padding: 0; background: none; }
 .texto-legal button { background: none; color: #8A6A2E; font-weight: 600; text-decoration: underline; cursor: pointer; font-size: 1rem; padding: 0; }
 
 .link-privacidade { color: var(--dourado-claro); text-decoration: underline; }
+
+/* Foto do advogado no topo da página inicial (dez/2026) */
+.hero-advogado { margin: 0; justify-self: center; width: 100%; max-width: 380px; }
+.hero-retrato { aspect-ratio: 4 / 5; height: auto; max-height: none; object-position: center top; }
+.hero-advogado figcaption { margin-top: 14px; text-align: center; color: var(--branco); line-height: 1.4; }
+.hero-advogado figcaption strong { display: block; font-size: 1.1rem; color: var(--dourado-claro); }
+.hero-advogado figcaption span { font-size: 0.9rem; opacity: 0.85; }
+.responsavel-segundo { margin-top: 36px; }
+img.responsavel-foto[src*="rafhael"] { object-position: center 12%; }
