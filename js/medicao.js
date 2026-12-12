@@ -44,7 +44,10 @@
         if (!a) { return; }
         var href = a.getAttribute('href') || '';
         var origem = a.getAttribute('data-cta') || 'sem_marcacao';
-        if (href.indexOf('wa.me/') !== -1) { window.fragaEvento('clique_whatsapp', { origem: origem }); }
+        if (href.indexOf('wa.me/') !== -1) {
+            window.fragaEvento('clique_whatsapp', { origem: origem });
+            if (window.fragaContar) { window.fragaContar('whatsapp'); } /* só a contagem por página, sem cookie */
+        }
         else if (href.indexOf('writereview') !== -1 || href.indexOf('maps?cid=') !== -1) { window.fragaEvento('clique_avaliacoes', { origem: origem }); }
     }, true);
 

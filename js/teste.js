@@ -1,4 +1,5 @@
-/* Teste "Tenho direito?" — roda só no navegador, não envia nem guarda dados. */
+/* Teste "Tenho direito?" — as respostas ficam só no navegador. No fim, a pessoa escolhe:
+   mandar pelo WhatsApp ou, se quiser, deixar nome e WhatsApp no formulário "A gente te chama" (js/contato.js). */
 (function () {
     var cfg = window.TESTE;
     var raiz = document.getElementById('teste');
@@ -78,9 +79,14 @@
             '<a class="wpp-button teste-cta" data-cta="teste_' + cfg.id + '_' + r.nivel + '" href="' + link +
             '" target="_blank" rel="noopener noreferrer">Enviar minhas respostas no WhatsApp</a>' +
             '<p class="teste-aviso">As suas respostas vão junto na mensagem, e você pode revisar antes de enviar. Este teste é uma orientação inicial e não garante o benefício: a análise depende dos seus documentos.</p>' +
+            '<div class="teste-contato"></div>' +
             '<button type="button" class="teste-voltar teste-refazer">Refazer o teste</button>' +
             '</div>';
         if (window.fragaEvento) { window.fragaEvento('teste_concluido', { teste: cfg.id, resultado: r.nivel }); }
+        if (window.fragaContar) { window.fragaContar('teste_concluido', 'teste-' + cfg.id); }
+        if (window.fragaFormularioContato) {
+            window.fragaFormularioContato(raiz.querySelector('.teste-contato'), 'teste-' + cfg.id, r.selo + '. ' + r.titulo);
+        }
         raiz.querySelector('.teste-pergunta').focus();
         raiz.querySelector('.teste-refazer').addEventListener('click', function () {
             respostas = {}; historico = []; mostrar(0);

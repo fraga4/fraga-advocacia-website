@@ -581,3 +581,25 @@ img.responsavel-foto { object-fit: cover; padding: 0; background: none; }
 .hero-advogado figcaption span { font-size: 0.9rem; opacity: 0.85; }
 .responsavel-segundo { margin-top: 36px; }
 img.responsavel-foto[src*="rafhael"] { object-position: center 12%; }
+
+/* "A gente te chama" (fim dos testes) */
+.teste-contato { margin-top: 8px; }
+.contato-ou { text-align: center; color: #777; font-size: 0.88rem; margin: 22px 0 10px; }
+.contato-form { border: 1px solid #e7e2d6; border-radius: 20px; padding: 20px 18px; display: grid; gap: 6px; text-align: left; }
+.contato-form h3 { font-size: 1.15rem; color: var(--preto); }
+.contato-sub { color: #666; font-size: 0.88rem; margin-bottom: 6px; }
+.contato-form label { font-weight: 600; font-size: 0.85rem; color: #444; margin-top: 6px; }
+.contato-form input:not([type=checkbox]) { width: 100%; border: 1.5px solid rgba(0,0,0,0.15); border-radius: 12px; padding: 12px 14px; font: inherit; font-size: 1rem; background: #fafafa; outline: none; }
+.contato-form input:not([type=checkbox]):focus { border-color: var(--dourado); background: #fff; }
+.contato-dois { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.contato-form .contato-aceite { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 0.82rem; color: #555; line-height: 1.45; margin-top: 10px; }
+.contato-aceite a { color: #8a6e33; text-decoration: underline; }
+.contato-aceite input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--dourado); flex: none; }
+.contato-armadilha { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.contato-erro { color: #b4382f; font-size: 0.88rem; }
+.contato-enviar { margin-top: 10px; background: var(--preto); color: var(--dourado-claro); border: 0; border-radius: 99px; padding: 14px; font: inherit; font-weight: 600; font-size: 1rem; cursor: pointer; }
+.contato-enviar:disabled { opacity: .6; cursor: default; }
+.contato-nota { font-size: 0.78rem; color: #888; line-height: 1.45; margin-top: 6px; }
+.contato-ok { border: 1px solid #cfe9d7; background: #f1faf4; border-radius: 20px; padding: 20px 18px; text-align: left; }
+.contato-ok h3 { color: #1d6b35; margin-bottom: 6px; }
+@media (max-width: 480px) { .contato-dois { grid-template-columns: 1fr; } }
